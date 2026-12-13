@@ -7,6 +7,8 @@ permalink: /publications/
 
 ### Preprints
 
+* Mitra A, **Mukherjee A**, Kessler R. Binning is Sinning: Absolution for the Unbinned Supernova Hubble Diagram. *arXiv* [Preprint]. 2026. Available from: https://arxiv.org. doi: 10.48550/arXiv.2611.29894.
+
 * **Mukherjee A**, Gaskins JT, Albert JM, Dey T, Chakraborty S. Covariate Informed Identification of Heterogeneity and Outliers in Longitudinal Data. *arXiv* [Preprint]. 2026. Available from: https://arxiv.org. doi: 10.48550/arXiv.2608.10095.
 
 * Sarkar S, **Mukherjee A**, Gaskins JT, Levy S, Qiu P, Datta S. Analyzing Zero-inflated Clustered Dental Data. *arXiv* [Preprint]. 2025. Available from: https://arxiv.org/abs/2412.11348.
